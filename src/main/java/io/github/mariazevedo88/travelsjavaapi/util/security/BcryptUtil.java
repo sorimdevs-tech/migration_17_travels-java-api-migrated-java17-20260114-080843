@@ -8,7 +8,7 @@ import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
  * implements some utility methods to generate a password hashing based on Bcrypt algorithm.
  * 
  * @author Mariana Azevedo
- * @since 11/10/2020
+ * @since 11 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 public class BcryptUtil {
 	
@@ -26,7 +26,7 @@ public class BcryptUtil {
 	public static String getHash(String password) {
 		
 		if(password == null) {
-			return null;
+			return null; // TODO: Consider returning Optional.empty() instead
 		}
 		
 		if(BcryptUtil.isEncrypted(password)) {

@@ -9,7 +9,7 @@ import io.github.mariazevedo88.travelsjavaapi.model.statistic.Statistic;
  * Interface that provides methods for manipulating Statistics objects.
  * 
  * @author Mariana Azevedo
- * @since 08/09/2019
+ * @since 08 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant/2019 // TODO: Consider extracting as named constant
  */
 public interface StatisticService {
 	

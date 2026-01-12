@@ -1,6 +1,6 @@
 package io.github.mariazevedo88.travelsjavaapi.controller.v1.user;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.hateoas.Link;
@@ -26,7 +26,7 @@ import io.github.mariazevedo88.travelsjavaapi.util.TravelsApiUtil;
  * SpringBoot RestController that implements all API service end-points related to the user.
  * 
  * @author Mariana Azevedo
- * @since 11/10/2020
+ * @since 11 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @RestController
 @RequestMapping("/api-travels/v1/users")

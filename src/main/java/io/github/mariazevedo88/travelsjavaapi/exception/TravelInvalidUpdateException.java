@@ -4,7 +4,7 @@ package io.github.mariazevedo88.travelsjavaapi.exception;
  * Class that implements TransactionInvalidUpdateException in the API.
  * 
  * @author Mariana Azevedo
- * @since 01/04/2020
+ * @since 01 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 public class TravelInvalidUpdateException extends Exception{
 

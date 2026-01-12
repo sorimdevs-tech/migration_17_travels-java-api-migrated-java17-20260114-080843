@@ -3,12 +3,12 @@ package io.github.mariazevedo88.travelsjavaapi.model.statistic;
 import java.io.Serializable;
 import java.math.BigDecimal;
 
-import javax.persistence.Column;
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-import javax.persistence.Table;
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 import org.modelmapper.ModelMapper;
 
@@ -23,7 +23,7 @@ import lombok.ToString;
  * Class that implements the Statistic structure.
  * 
  * @author Mariana Azevedo
- * @since 01/04/2020
+ * @since 01 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Entity
 @Getter

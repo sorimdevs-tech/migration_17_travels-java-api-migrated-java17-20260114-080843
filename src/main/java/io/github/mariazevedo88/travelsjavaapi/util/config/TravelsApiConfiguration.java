@@ -19,7 +19,7 @@ import io.github.mariazevedo88.travelsjavaapi.util.converters.LocalDateTimeConve
  * Class that implements the necessary settings for the API to works.
  *  
  * @author Mariana Azevedo
- * @since 02/04/2020
+ * @since 02 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Configuration
 public class TravelsApiConfiguration {

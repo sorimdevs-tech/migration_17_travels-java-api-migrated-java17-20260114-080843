@@ -4,7 +4,7 @@ package io.github.mariazevedo88.travelsjavaapi.exception;
  * Class that implements DuplicateStatisticsException in the API
  * 
  * @author Mariana Azevedo
- * @since 23/08/2020
+ * @since 23 // TODO: Consider extracting as named constant/08 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 public class DuplicateStatisticsException extends Exception {
 

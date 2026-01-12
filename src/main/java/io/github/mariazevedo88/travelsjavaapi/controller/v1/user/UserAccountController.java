@@ -1,6 +1,6 @@
 package io.github.mariazevedo88.travelsjavaapi.controller.v1.user;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.hateoas.Link;
@@ -28,7 +28,7 @@ import io.github.mariazevedo88.travelsjavaapi.util.TravelsApiUtil;
  * user account that the user's have.
  * 
  * @author Mariana Azevedo
- * @since 13/10/2020
+ * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @RestController
 @RequestMapping("/api-travels/v1/users-accounts")

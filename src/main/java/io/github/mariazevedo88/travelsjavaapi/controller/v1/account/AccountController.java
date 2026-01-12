@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Optional;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.hateoas.Link;
@@ -39,7 +39,7 @@ import lombok.extern.log4j.Log4j2;
  * SpringBoot RestController that creates all service end-points related to the account.
  * 
  * @author Mariana Azevedo
- * @since 31/10/2020
+ * @since 31 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Log4j2
 @RestController

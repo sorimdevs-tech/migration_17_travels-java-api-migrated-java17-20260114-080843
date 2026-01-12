@@ -2,14 +2,14 @@ package io.github.mariazevedo88.travelsjavaapi.model.user;
 
 import java.io.Serializable;
 
-import javax.persistence.Entity;
-import javax.persistence.FetchType;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-import javax.persistence.JoinColumn;
-import javax.persistence.ManyToOne;
-import javax.persistence.Table;
+import jakarta.persistence.Entity;
+import jakarta.persistence.FetchType;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.JoinColumn;
+import jakarta.persistence.ManyToOne;
+import jakarta.persistence.Table;
 
 import org.modelmapper.ModelMapper;
 
@@ -25,7 +25,7 @@ import lombok.Setter;
  * an User and Account relationship in the Travels Java API.
  * 
  * @author Mariana Azevedo
- * @since 12/10/2020
+ * @since 12 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Entity
 @Getter

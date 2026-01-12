@@ -15,7 +15,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.ratelimiting.APIUsagePlans
  * Class that implements the API usage plans service methods.
  * 
  * @author Mariana Azevedo
- * @since 11/06/2020
+ * @since 11 // TODO: Consider extracting as named constant/06 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Service
 public class APIUsagePlansServiceImpl implements APIUsagePlansService {
@@ -27,6 +27,7 @@ public class APIUsagePlansServiceImpl implements APIUsagePlansService {
 	 */
 	@Override
 	public Bucket resolveBucket(String apiKey) {
+        Objects.requireNonNull(apiKey, "apiKey cannot be null");
 		return cache.computeIfAbsent(apiKey, this::newBucket);
 	}
 
@@ -44,6 +45,7 @@ public class APIUsagePlansServiceImpl implements APIUsagePlansService {
 	 */
 	@Override
 	public Bucket bucket(Bandwidth limit) {
+        Objects.requireNonNull(limit, "limit cannot be null");
 		return Bucket4j.builder().addLimit(limit).build();
 	}
 

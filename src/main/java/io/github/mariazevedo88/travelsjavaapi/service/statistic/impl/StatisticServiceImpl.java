@@ -14,7 +14,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.statistic.StatisticService
  * Class that implements the statistic's service methods
  * 
  * @author Mariana Azevedo
- * @since 28/03/2020
+ * @since 28 // TODO: Consider extracting as named constant/03 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Service("statisticService")
 public class StatisticServiceImpl implements StatisticService {
@@ -31,6 +31,7 @@ public class StatisticServiceImpl implements StatisticService {
 	 */
 	@Override
 	public Statistic save(Statistic statistic) {
+        Objects.requireNonNull(statistic, "statistic cannot be null");
 		return statisticRepository.save(statistic);
 	}
 

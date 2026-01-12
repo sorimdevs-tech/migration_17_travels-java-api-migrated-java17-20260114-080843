@@ -14,7 +14,7 @@ import io.github.mariazevedo88.travelsjavaapi.model.statistic.Statistic;
  * Interface that implements the Statistic Repository, with JPA CRUD methods.
  *  
  * @author Mariana Azevedo
- * @since 28/03/2020
+ * @since 28 // TODO: Consider extracting as named constant/03 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Repository
 public interface StatisticRepository extends JpaRepository<Statistic, Long> {

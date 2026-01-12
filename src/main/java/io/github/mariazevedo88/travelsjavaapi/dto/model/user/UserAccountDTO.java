@@ -1,6 +1,6 @@
 package io.github.mariazevedo88.travelsjavaapi.dto.model.user;
 
-import javax.validation.constraints.NotNull;
+import jakarta.validation.constraints.NotNull;
 
 import org.springframework.hateoas.RepresentationModel;
 
@@ -17,7 +17,7 @@ import lombok.Setter;
  * Class that implements User Account data transfer object (DTO)
  * 
  * @author Mariana Azevedo
- * @since 13/10/2020
+ * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Getter
 @Setter

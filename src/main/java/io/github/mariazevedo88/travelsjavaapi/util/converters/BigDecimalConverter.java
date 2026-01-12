@@ -10,7 +10,7 @@ import com.zero_x_baadf00d.partialize.converter.Converter;
  * Class that converts a given data in BigDecimal format to a JSON compatible format
  * 
  * @author Mariana Azevedo
- * @since 17/09/2020
+ * @since 17 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 public class BigDecimalConverter implements Converter<BigDecimal> {
 
@@ -19,6 +19,9 @@ public class BigDecimalConverter implements Converter<BigDecimal> {
 	 */
 	@Override
 	public void convert(String fieldName, BigDecimal data, ObjectNode node) {
+        Objects.requireNonNull(node, "node cannot be null");
+        Objects.requireNonNull(data, "data cannot be null");
+        Objects.requireNonNull(fieldName, "fieldName cannot be null");
 		node.put(fieldName, data.doubleValue());
 	}
 

@@ -10,7 +10,7 @@ import java.util.Optional;
 
 import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.linkTo;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
@@ -50,7 +50,7 @@ import lombok.extern.log4j.Log4j2;
  * SpringBoot RestController that creates all service end-points related to the travel.
  * 
  * @author Mariana Azevedo
- * @since 08/09/2019
+ * @since 08 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant/2019 // TODO: Consider extracting as named constant
  */
 @Log4j2
 @RestController

@@ -12,7 +12,7 @@ import lombok.Setter;
  * Class that implements a generic response to the API end-points.
  * 
  * @author Mariana Azevedo
- * @since 01/04/2020
+ * @since 01 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  *
  * @param <T>
  */
@@ -34,6 +34,7 @@ public class Response<T> {
 	 * @param msgError
 	 */
     public void addErrorMsgToResponse(String msgError) {
+        Objects.requireNonNull(msgError, "msgError cannot be null");
         ResponseError error = new ResponseError()
         		.setDetails(msgError)
                 .setTimestamp(LocalDateTime.now());

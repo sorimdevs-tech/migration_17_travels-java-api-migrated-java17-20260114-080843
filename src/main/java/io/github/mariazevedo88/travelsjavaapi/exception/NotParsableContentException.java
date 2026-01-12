@@ -4,7 +4,7 @@ package io.github.mariazevedo88.travelsjavaapi.exception;
  * Class that implements NotParsableContentException in the API
  * 
  * @author Mariana Azevedo
- * @since 14/09/2019
+ * @since 14 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant/2019 // TODO: Consider extracting as named constant
  */
 public class NotParsableContentException extends Exception{
 

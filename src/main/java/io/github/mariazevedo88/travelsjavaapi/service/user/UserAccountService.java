@@ -8,7 +8,7 @@ import io.github.mariazevedo88.travelsjavaapi.model.user.UserAccount;
  * Interface that provides methods for manipulating User Account objects.
  * 
  * @author Mariana Azevedo
- * @since 13/10/2020
+ * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 public interface UserAccountService {
 	

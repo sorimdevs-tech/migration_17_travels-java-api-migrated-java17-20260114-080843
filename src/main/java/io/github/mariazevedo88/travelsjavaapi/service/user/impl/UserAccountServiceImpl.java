@@ -13,7 +13,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.user.UserAccountService;
  * Class that implements the user's account service methods
  * 
  * @author Mariana Azevedo
- * @since 13/10/2020
+ * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Service
 public class UserAccountServiceImpl implements UserAccountService {
@@ -26,6 +26,7 @@ public class UserAccountServiceImpl implements UserAccountService {
 	 */
 	@Override
 	public UserAccount save(UserAccount userTransaction) {
+        Objects.requireNonNull(userTransaction, "userTransaction cannot be null");
 		return repository.save(userTransaction);
 	}
 

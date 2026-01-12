@@ -11,7 +11,7 @@ import io.github.mariazevedo88.travelsjavaapi.model.user.UserAccount;
  * and other customized searches.
  *  
  * @author Mariana Azevedo
- * @since 13/10/2020
+ * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 public interface UserAccountRepository extends JpaRepository<UserAccount, Long> {
 

@@ -2,7 +2,7 @@ package io.github.mariazevedo88.travelsjavaapi.dto.model.statistic;
 
 import java.math.BigDecimal;
 
-import javax.validation.constraints.NotNull;
+import jakarta.validation.constraints.NotNull;
 
 import org.springframework.hateoas.RepresentationModel;
 
@@ -15,7 +15,7 @@ import lombok.Setter;
  * Class that implements Statistic data transfer object (DTO)
  * 
  * @author Mariana Azevedo
- * @since 01/04/2020
+ * @since 01 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Getter
 @Setter

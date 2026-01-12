@@ -29,7 +29,7 @@ import io.swagger.annotations.ApiOperation;
  * SpringBoot RestController that creates all service end-points related to the statistics.
  * 
  * @author Mariana Azevedo
- * @since 09/09/2019
+ * @since 09 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/09/2019 // TODO: Consider extracting as named constant
  */
 @RestController
 @RequestMapping("/api-travels/v1/statistics")

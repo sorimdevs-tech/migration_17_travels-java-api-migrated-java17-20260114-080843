@@ -16,7 +16,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.user.UserService;
  * Class that implements UserDetailsService interface which loads user-specific data.
  * 
  * @author Mariana Azevedo
- * @since 13/10/2020
+ * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Service
 public class JwtUserDetailsServiceImpl implements UserDetailsService {

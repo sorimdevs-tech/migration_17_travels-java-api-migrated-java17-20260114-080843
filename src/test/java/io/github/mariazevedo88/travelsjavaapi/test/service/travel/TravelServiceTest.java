@@ -43,7 +43,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.travel.TravelService;
  * Class that implements tests of the TravelService features.
  * 
  * @author Mariana Azevedo
- * @since 05/04/2020
+ * @since 05 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @SpringBootTest
 @ActiveProfiles("test")

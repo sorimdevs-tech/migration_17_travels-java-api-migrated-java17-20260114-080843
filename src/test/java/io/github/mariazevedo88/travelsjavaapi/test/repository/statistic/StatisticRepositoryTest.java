@@ -22,7 +22,7 @@ import io.github.mariazevedo88.travelsjavaapi.repository.statistic.StatisticRepo
  * Class that implements tests of the StatisticRepository features
  * 
  * @author Mariana Azevedo
- * @since 24/03/2020
+ * @since 24 // TODO: Consider extracting as named constant/03 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @SpringBootTest
 @ActiveProfiles("test")

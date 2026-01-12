@@ -1,6 +1,6 @@
 package io.github.mariazevedo88.travelsjavaapi.controller.v1.security;
 
-import javax.validation.Valid;
+import jakarta.validation.Valid;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;

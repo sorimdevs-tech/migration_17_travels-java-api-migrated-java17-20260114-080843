@@ -24,7 +24,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.travel.TravelService;
  * Class that implements the travel's service methods
  * 
  * @author Mariana Azevedo
- * @since 28/03/2020
+ * @since 28 // TODO: Consider extracting as named constant/03 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Service
 public class TravelServiceImpl implements TravelService {
@@ -41,6 +41,7 @@ public class TravelServiceImpl implements TravelService {
 	 */
 	@Override
 	public Travel save(Travel travel) {
+        Objects.requireNonNull(travel, "travel cannot be null");
 		return travelRepository.save(travel);
 	}
 
@@ -58,6 +59,7 @@ public class TravelServiceImpl implements TravelService {
 	 */
 	@Override
 	public void deleteById(Long travelId) {
+        Objects.requireNonNull(travelId, "travelId cannot be null");
 		travelRepository.deleteById(travelId);		
 	}
 
@@ -95,6 +97,8 @@ public class TravelServiceImpl implements TravelService {
 	 */
 	@Override
 	public TravelDTO getPartialJsonResponse(String fields, TravelDTO dto) {
+        Objects.requireNonNull(dto, "dto cannot be null");
+        Objects.requireNonNull(fields, "fields cannot be null");
 		
 		final Partialize partialize = new Partialize();
 		final ContainerNode<?> node = partialize.buildPartialObject(fields, TravelDTO.class, dto);

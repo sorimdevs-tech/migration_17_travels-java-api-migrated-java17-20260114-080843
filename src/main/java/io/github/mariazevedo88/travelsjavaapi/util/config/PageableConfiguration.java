@@ -9,7 +9,7 @@ import org.springframework.data.web.config.SortHandlerMethodArgumentResolverCust
  * Class that implements the necessary settings to the pagination feature works correctly.
  * 
  * @author Mariana Azevedo
- * @since 20/09/2020
+ * @since 20 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Configuration
 public class PageableConfiguration {

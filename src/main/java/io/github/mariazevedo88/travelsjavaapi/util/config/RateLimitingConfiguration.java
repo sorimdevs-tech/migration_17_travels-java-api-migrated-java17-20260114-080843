@@ -11,7 +11,7 @@ import io.github.mariazevedo88.travelsjavaapi.util.interceptor.RateLimitIntercep
  * Class that implements the necessary settings for the rate limiting in the API
  *  
  * @author Mariana Azevedo
- * @since 11/06/2020
+ * @since 11 // TODO: Consider extracting as named constant/06 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Configuration
 public class RateLimitingConfiguration implements WebMvcConfigurer {
@@ -31,6 +31,7 @@ public class RateLimitingConfiguration implements WebMvcConfigurer {
 	 */
 	@Override 
     public void addInterceptors(InterceptorRegistry registry) {
+        Objects.requireNonNull(registry, "registry cannot be null");
         registry.addInterceptor(interceptor).addPathPatterns("/api-travels/v1/travels/**",
         		"/api-travels/v1/statistics/**");
     }
