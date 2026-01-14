@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.repository.statistic;
 
 import java.math.BigDecimal;
@@ -14,7 +15,7 @@ import io.github.mariazevedo88.travelsjavaapi.model.statistic.Statistic;
  * Interface that implements the Statistic Repository, with JPA CRUD methods.
  *  
  * @author Mariana Azevedo
- * @since 28 // TODO: Consider extracting as named constant/03 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
+ * @since 28 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/03 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Repository
 public interface StatisticRepository extends JpaRepository<Statistic, Long> {

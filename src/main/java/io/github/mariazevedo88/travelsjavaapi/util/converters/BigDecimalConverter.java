@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.util.converters;
 
 import java.math.BigDecimal;
@@ -10,7 +11,7 @@ import com.zero_x_baadf00d.partialize.converter.Converter;
  * Class that converts a given data in BigDecimal format to a JSON compatible format
  * 
  * @author Mariana Azevedo
- * @since 17 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
+ * @since 17 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 public class BigDecimalConverter implements Converter<BigDecimal> {
 

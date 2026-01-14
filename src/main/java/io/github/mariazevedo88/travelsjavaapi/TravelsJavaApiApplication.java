@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi;
 
 import java.time.LocalDateTime;
@@ -11,7 +12,7 @@ import lombok.extern.log4j.Log4j2;
  * Class that starts the application
  * 
  * @author Mariana Azevedo
- * @since 03 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant 
+ * @since 03 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant 
  */
 @Log4j2
 @SpringBootApplication

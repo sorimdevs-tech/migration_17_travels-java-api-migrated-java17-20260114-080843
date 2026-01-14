@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.service.ratelimiting.impl;
 
 import java.util.Map;
@@ -15,7 +16,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.ratelimiting.APIUsagePlans
  * Class that implements the API usage plans service methods.
  * 
  * @author Mariana Azevedo
- * @since 11 // TODO: Consider extracting as named constant/06 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
+ * @since 11 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/06 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Service
 public class APIUsagePlansServiceImpl implements APIUsagePlansService {

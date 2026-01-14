@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.dto.response;
 
 import java.time.LocalDateTime;
@@ -12,7 +13,7 @@ import lombok.Setter;
  * Class that implements a generic response to the API end-points.
  * 
  * @author Mariana Azevedo
- * @since 01 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
+ * @since 01 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  *
  * @param <T>
  */

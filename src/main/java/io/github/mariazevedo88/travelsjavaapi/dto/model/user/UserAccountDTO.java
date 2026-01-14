@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.dto.model.user;
 
 import jakarta.validation.constraints.NotNull;
@@ -17,7 +18,7 @@ import lombok.Setter;
  * Class that implements User Account data transfer object (DTO)
  * 
  * @author Mariana Azevedo
- * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
+ * @since 13 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Getter
 @Setter

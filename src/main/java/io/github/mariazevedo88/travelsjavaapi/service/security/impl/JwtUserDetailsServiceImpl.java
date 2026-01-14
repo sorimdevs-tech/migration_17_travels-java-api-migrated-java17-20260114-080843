@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.service.security.impl;
 
 import java.util.Optional;
@@ -16,7 +17,7 @@ import io.github.mariazevedo88.travelsjavaapi.service.user.UserService;
  * Class that implements UserDetailsService interface which loads user-specific data.
  * 
  * @author Mariana Azevedo
- * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
+ * @since 13 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Service
 public class JwtUserDetailsServiceImpl implements UserDetailsService {

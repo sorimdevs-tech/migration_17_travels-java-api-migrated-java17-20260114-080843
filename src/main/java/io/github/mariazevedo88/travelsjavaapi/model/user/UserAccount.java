@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.model.user;
 
 import java.io.Serializable;
@@ -25,7 +26,7 @@ import lombok.Setter;
  * an User and Account relationship in the Travels Java API.
  * 
  * @author Mariana Azevedo
- * @since 12 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
+ * @since 12 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Entity
 @Getter

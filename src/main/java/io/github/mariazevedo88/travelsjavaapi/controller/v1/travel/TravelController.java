@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.controller.v1.travel;
 
 import static org.springframework.hateoas.server.mvc.WebMvcLinkBuilder.methodOn;
@@ -50,7 +51,7 @@ import lombok.extern.log4j.Log4j2;
  * SpringBoot RestController that creates all service end-points related to the travel.
  * 
  * @author Mariana Azevedo
- * @since 08 // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant/2019 // TODO: Consider extracting as named constant
+ * @since 08 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/09 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2019 // TODO: Consider extracting as named constant
  */
 @Log4j2
 @RestController

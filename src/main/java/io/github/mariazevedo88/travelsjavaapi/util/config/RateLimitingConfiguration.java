@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.util.config;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -11,7 +12,7 @@ import io.github.mariazevedo88.travelsjavaapi.util.interceptor.RateLimitIntercep
  * Class that implements the necessary settings for the rate limiting in the API
  *  
  * @author Mariana Azevedo
- * @since 11 // TODO: Consider extracting as named constant/06 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
+ * @since 11 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/06 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Configuration
 public class RateLimitingConfiguration implements WebMvcConfigurer {

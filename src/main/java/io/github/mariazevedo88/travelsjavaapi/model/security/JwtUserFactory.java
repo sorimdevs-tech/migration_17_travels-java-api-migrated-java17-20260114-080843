@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.model.security;
 
 import java.util.ArrayList;
@@ -15,7 +16,7 @@ import lombok.NoArgsConstructor;
  * Class that implements a factory to create a JwtUser.
  * 
  * @author Mariana Azevedo
- * @since 11 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
+ * @since 11 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @NoArgsConstructor(access = AccessLevel.PRIVATE)
 public class JwtUserFactory {

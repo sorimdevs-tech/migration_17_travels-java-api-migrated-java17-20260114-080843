@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.controller.v1.statistic;
 
 import java.math.BigDecimal;
@@ -29,7 +30,7 @@ import io.swagger.annotations.ApiOperation;
  * SpringBoot RestController that creates all service end-points related to the statistics.
  * 
  * @author Mariana Azevedo
- * @since 09 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/09/2019 // TODO: Consider extracting as named constant
+ * @since 09 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/09/2019 // TODO: Consider extracting as named constant
  */
 @RestController
 @RequestMapping("/api-travels/v1/statistics")

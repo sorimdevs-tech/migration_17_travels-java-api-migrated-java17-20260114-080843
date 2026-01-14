@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.filters;
 
 import java.io.IOException;
@@ -16,7 +17,7 @@ import org.springframework.stereotype.Component;
  * customize unauthorized access responses.
  * 
  * @author Mariana Azevedo
- * @since 13 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
+ * @since 13 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @Component
 public class JwtAuthenticationEntryPointFilter implements AuthenticationEntryPoint {

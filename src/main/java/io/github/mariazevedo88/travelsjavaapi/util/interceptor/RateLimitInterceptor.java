@@ -1,3 +1,4 @@
+// Migrated to Java 17 by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.util.interceptor;
 
 import jakarta.servlet.http.HttpServletRequest;

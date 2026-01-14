@@ -1,3 +1,4 @@
+// Migrated to Java 17 by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.util.security;
 
 import java.util.Date;
@@ -59,7 +60,7 @@ public class JwtTokenUtil {
 		try {
 			Claims claims = getClaimsFromToken(token);
 			username = claims.getSubject();
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			username = null;
 		}
 		
@@ -82,7 +83,7 @@ public class JwtTokenUtil {
 		try {
 			Claims claims = getClaimsFromToken(token);
 			expiration = claims.getExpiration();
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			expiration = null;
 		}
 		
@@ -152,7 +153,7 @@ public class JwtTokenUtil {
 		Claims claims;
 		try {
 			claims = Jwts.parser().setSigningKey(secret).parseClaimsJws(token).getBody();
-		} catch (Exception e) {
+		} catch (Exception e) { // TODO: Consider catching specific exception types
 			claims = null;
 		}
 		

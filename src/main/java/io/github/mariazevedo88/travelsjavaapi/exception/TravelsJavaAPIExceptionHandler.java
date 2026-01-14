@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.exception;
 
 import org.springframework.http.HttpStatus;
@@ -17,7 +18,7 @@ import io.github.mariazevedo88.travelsjavaapi.dto.response.Response;
  * and sending the proper response to the client.
  * 
  * @author Mariana Azevedo
- * @since 01 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
+ * @since 01 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  *
  * @param <T>
  */

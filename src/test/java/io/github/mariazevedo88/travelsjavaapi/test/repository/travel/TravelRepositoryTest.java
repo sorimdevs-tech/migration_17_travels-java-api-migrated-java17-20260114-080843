@@ -1,3 +1,4 @@
+// Migrated to Java 17 by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.test.repository.travel;
 
 import static org.junit.jupiter.api.Assertions.assertFalse;

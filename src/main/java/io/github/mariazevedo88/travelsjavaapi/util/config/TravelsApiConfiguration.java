@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.util.config;
 
 import java.util.ArrayList;
@@ -19,7 +20,7 @@ import io.github.mariazevedo88.travelsjavaapi.util.converters.LocalDateTimeConve
  * Class that implements the necessary settings for the API to works.
  *  
  * @author Mariana Azevedo
- * @since 02 // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
+ * @since 02 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/04 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/2020 // TODO: Consider extracting as named constant
  */
 @Configuration
 public class TravelsApiConfiguration {

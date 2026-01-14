@@ -1,3 +1,4 @@
+// Migrated to Java 17 // TODO: Consider extracting as named constant by Java Migration Accelerator
 package io.github.mariazevedo88.travelsjavaapi.controller.v1.user;
 
 import jakarta.validation.Valid;
@@ -26,7 +27,7 @@ import io.github.mariazevedo88.travelsjavaapi.util.TravelsApiUtil;
  * SpringBoot RestController that implements all API service end-points related to the user.
  * 
  * @author Mariana Azevedo
- * @since 11 // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
+ * @since 11 // TODO: Consider extracting as named constant // TODO: Consider extracting as named constant/10/2020 // TODO: Consider extracting as named constant
  */
 @RestController
 @RequestMapping("/api-travels/v1/users")
